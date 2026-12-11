@@ -1,0 +1,18 @@
+cff-version: 1.2.0
+message: "If you use this dataset, please cite it as below."
+title: "Biblical Canon Comparison: how many books, by tradition"
+type: dataset
+authors:
+  - name: "The Library of Alexandria"
+    website: "https://libraryofalexandria.com"
+version: "2026-12-11"
+date-released: "2026-12-11"
+license: CC-BY-4.0
+url: "https://libraryofalexandria.com/pages/ethiopian-bible"
+repository-code: "https://github.com/ltvspot/bible-canon-comparison-dataset"
+keywords:
+  - biblical canon
+  - Ethiopian Bible
+  - Apocrypha
+  - open data
+  - reference

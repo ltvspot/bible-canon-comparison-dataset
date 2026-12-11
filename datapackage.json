@@ -1,0 +1,135 @@
+{
+  "name": "bible-canon-comparison",
+  "title": "Biblical Canon Comparison: how many books, by tradition",
+  "version": "2026-12-11",
+  "description": "Book counts and a book-by-book matrix for the Jewish, Protestant, Catholic, Eastern Orthodox, Ethiopian Orthodox Tewahedo and Syriac Peshitta canons.",
+  "homepage": "https://libraryofalexandria.com/pages/ethiopian-bible",
+  "licenses": [
+    {
+      "name": "CC-BY-4.0",
+      "path": "https://creativecommons.org/licenses/by/4.0/",
+      "title": "Creative Commons Attribution 4.0"
+    }
+  ],
+  "contributors": [
+    {
+      "title": "The Library of Alexandria",
+      "path": "https://libraryofalexandria.com",
+      "role": "publisher"
+    }
+  ],
+  "resources": [
+    {
+      "name": "canon-traditions",
+      "path": "canon_traditions.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "schema": {
+        "fields": [
+          {
+            "name": "id",
+            "type": "string"
+          },
+          {
+            "name": "tradition",
+            "type": "string"
+          },
+          {
+            "name": "old_testament_books",
+            "type": "integer"
+          },
+          {
+            "name": "new_testament_books",
+            "type": "integer"
+          },
+          {
+            "name": "total_books",
+            "type": "integer"
+          },
+          {
+            "name": "notes",
+            "type": "string"
+          },
+          {
+            "name": "hub_url",
+            "type": "string",
+            "format": "uri"
+          }
+        ]
+      }
+    },
+    {
+      "name": "canon-books",
+      "path": "canon_books.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "schema": {
+        "fields": [
+          {
+            "name": "book",
+            "type": "string"
+          },
+          {
+            "name": "section",
+            "type": "string"
+          },
+          {
+            "name": "group",
+            "type": "string"
+          },
+          {
+            "name": "jewish_tanakh",
+            "type": "string"
+          },
+          {
+            "name": "protestant",
+            "type": "string"
+          },
+          {
+            "name": "catholic",
+            "type": "string"
+          },
+          {
+            "name": "eastern_orthodox",
+            "type": "string"
+          },
+          {
+            "name": "ethiopian_orthodox",
+            "type": "string"
+          },
+          {
+            "name": "syriac_peshitta",
+            "type": "string"
+          },
+          {
+            "name": "note",
+            "type": "string"
+          }
+        ]
+      }
+    },
+    {
+      "name": "reference-links",
+      "path": "reference_links.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "schema": {
+        "fields": [
+          {
+            "name": "title",
+            "type": "string"
+          },
+          {
+            "name": "url",
+            "type": "string",
+            "format": "uri"
+          },
+          {
+            "name": "description",
+            "type": "string"
+          }
+        ]
+      }
+    }
+  ]
+}

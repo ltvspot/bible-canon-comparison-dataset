@@ -1,0 +1,32 @@
+book,section,group,jewish_tanakh,protestant,catholic,eastern_orthodox,ethiopian_orthodox,syriac_peshitta,note
+Protestant Old Testament (39 books: Genesis to Malachi),Old Testament,protocanonical,yes*,yes,yes,yes,yes,yes,"*Same writings as the Tanakh's 24 books, grouped differently."
+"New Testament, Gospels to Acts, Pauline letters, Hebrews, James, 1 Peter, 1 John (22 books)",New Testament,protocanonical,no,yes,yes,yes,yes,yes,These 22 are the traditional Peshitta New Testament.
+"2 Peter, 2 John, 3 John, Jude, Revelation (5 books)",New Testament,protocanonical,no,yes,yes,yes,yes,varies,Not in the early Peshitta; later Syriac editions add them.
+Tobit,Old Testament,deuterocanonical,no,no,yes,yes,yes,varies,
+Judith,Old Testament,deuterocanonical,no,no,yes,yes,yes,varies,
+Additions to Esther,Old Testament,deuterocanonical,no,no,yes,yes,varies,varies,
+Wisdom of Solomon,Old Testament,deuterocanonical,no,no,yes,yes,yes,varies,
+Sirach (Ecclesiasticus),Old Testament,deuterocanonical,no,no,yes,yes,yes,varies,
+Baruch,Old Testament,deuterocanonical,no,no,yes,yes,yes,varies,The Letter of Jeremiah is chapter 6 of Baruch in Catholic Bibles.
+Letter of Jeremiah,Old Testament,deuterocanonical,no,no,yes,yes,varies,varies,
+Prayer of Azariah and Song of the Three Young Men (Daniel addition),Old Testament,deuterocanonical,no,no,yes,yes,varies,varies,
+Susanna (Daniel addition),Old Testament,deuterocanonical,no,no,yes,yes,varies,varies,
+Bel and the Dragon (Daniel addition),Old Testament,deuterocanonical,no,no,yes,yes,varies,varies,
+1 Maccabees,Old Testament,deuterocanonical,no,no,yes,yes,no,varies,Ethiopian 'Meqabyan' are different works despite the similar name.
+2 Maccabees,Old Testament,deuterocanonical,no,no,yes,yes,no,varies,Ethiopian 'Meqabyan' are different works despite the similar name.
+1 Esdras,Old Testament,additional,no,no,appendix,yes,varies,varies,
+3 Maccabees,Old Testament,additional,no,no,no,yes,no,varies,
+4 Maccabees,Old Testament,additional,no,no,no,appendix,no,varies,Printed as an appendix in some Greek Orthodox Bibles.
+Psalm 151,Old Testament,additional,no,no,appendix,yes,varies,varies,
+Prayer of Manasseh,Old Testament,additional,no,no,appendix,varies,varies,varies,
+2 Esdras (4 Ezra; Ethiopic: Ezra Sutuel),Old Testament,additional,no,no,appendix,varies,yes,varies,
+1 Enoch,Old Testament,additional,no,no,no,no,yes,no,Complete text survives only in Ge'ez; quoted in the letter of Jude.
+Jubilees,Old Testament,additional,no,no,no,no,yes,no,Complete text survives only in Ge'ez.
+1 Meqabyan,Old Testament,additional,no,no,no,no,yes,no,
+2 Meqabyan,Old Testament,additional,no,no,no,no,yes,no,
+3 Meqabyan,Old Testament,additional,no,no,no,no,yes,no,
+4 Baruch (Rest of the Words of Baruch),Old Testament,additional,no,no,no,no,yes,no,
+Sinodos,New Testament (broader Ethiopian canon),church_order,no,no,no,no,yes,no,Counted as one book or as four sections.
+Book of the Covenant,New Testament (broader Ethiopian canon),church_order,no,no,no,no,yes,no,
+Ethiopic Clement,New Testament (broader Ethiopian canon),church_order,no,no,no,no,yes,no,
+Ethiopic Didascalia,New Testament (broader Ethiopian canon),church_order,no,no,no,no,yes,no,
